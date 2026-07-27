@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://cottoni12.alnaddy-fatayat9.workers.dev/sitemap.xml
